@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adetona Adeyemi</title>
+<meta name="description" content="Adetona Adeyemi, full-stack and DevOps engineer. Web applications in Next.js and Python, and the AWS infrastructure they run on.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a0f0a);--ink:light-dark(#23120a,#fff3ea);--soft:light-dark(#6b5145,#d3b9aa);--line:light-dark(#ead9ce,#46301f);--tint:light-dark(#fff0e5,#291810);--hot:#ff6a13;--on:#23120a;--blue:light-dark(#1f35c7,#a9b6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,52px);font-weight:800}
+h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:22px;font-weight:700}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.hot{background:var(--hot);color:var(--on)}.hot :focus-visible{outline-color:var(--on)}
+.tint{background:var(--tint)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-weight:800;font-size:19px}
+header{padding:16px max(5vw,18px) 0;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero>div{padding-block:40px}
+.hero p{font-size:19px;margin:18px 0 28px;max-width:44ch}
+.hero svg{display:block;overflow:visible;width:100%;align-self:end}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;border:2px solid var(--on);background:none;color:var(--on);font:600 17px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.f{background:var(--on);color:#fff}.btn:hover{text-decoration:underline}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-bottom:clamp(36px,4vw,56px)}
+.lead+.lead,.shots+.lead{border-top:1px solid var(--line);padding-top:clamp(36px,4vw,56px)}
+.lead h3{font-size:clamp(26px,3vw,34px);margin-bottom:12px}
+.lead p{max-width:60ch}.lead .tech{color:var(--soft);margin:14px 0}
+.lk{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--blue);margin-right:20px}
+.flow{display:grid;gap:8px;align-content:center}
+.flow li{background:var(--tint);border-radius:10px;padding:13px 18px;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px}
+.flow b{font-weight:700}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.small{border-top:1px solid var(--line);padding-top:clamp(28px,3vw,44px)}
+.small p{margin:8px 0}
+.job{display:grid;grid-template-columns:11em minmax(0,1fr) minmax(0,1.5fr);gap:6px 32px;padding:24px 0;border-top:1px solid var(--line)}
+.job time,.job span,.meta{color:var(--soft)}.job span{display:block}
+.job time.now{color:var(--ink);font-weight:700}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.skills li{font-size:20px;font-weight:600;padding:9px 0;border-top:1px solid var(--line)}
+.skills h3{margin-bottom:14px}
+.cert li{padding:14px 0;border-top:1px solid var(--line)}.cert b{display:block;font-size:19px}
+.mail{font-size:clamp(22px,4vw,40px);font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere;display:inline-block;margin-bottom:24px}
+footer{margin-top:clamp(40px,5vw,72px);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);padding-bottom:clamp(36px,4vw,56px)}
+.shots figure{margin:0}.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+.shots figcaption{color:var(--soft);font-size:15px;margin-top:10px}
+@media(max-width:860px){.hero,.lead,.two,.skills,.shots{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}.job{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.flow li{grid-template-columns:minmax(0,1fr);gap:0}nav{gap:0 18px}nav a:first-child{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hot"><div class="in">
+<nav aria-label="Main"><a href="#top" id="top">Adetona Adeyemi</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div><h1>I build web apps and the cloud they run on.</h1>
+<p>I’m Adetona, a full-stack and DevOps engineer. I work in Next.js and Python, and deploy on AWS with Linux and Terraform.</p>
+<div class="row"><a class="btn f" href="#work">See my projects</a><a class="btn" href="#contact">Contact me</a></div></div>
+<svg viewBox="0 0 640 500" role="img" aria-label="Illustration of a desk with a monitor showing code, a small server rack, a plant and a mug">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffb45e"/><stop offset="1" stop-color="#ffdca6"/></linearGradient><clipPath id="w"><rect x="70" y="24" width="500" height="330" rx="18"/></clipPath></defs>
+<g clip-path="url(#w)"><rect x="70" y="24" width="500" height="330" fill="url(#sk)"/><circle cx="470" cy="112" r="44" fill="#fff4dc"/>
+<path d="M70 250q60-46 130-20t130-22 120 18 120-24v160H70z" fill="#f79a55"/>
+<path d="M70 300V236h44v-34h40v60h34v-84h46v96h60v-50h40v70h60V190h42v66h50v-40h84v150H70z" fill="#d9541a"/>
+<path d="M130 78q8-24 34-20 14-22 40-10 26-4 28 20 18 4 14 20H122q-8-6 8-10z" fill="#fff" opacity=".85"/></g>
+<rect x="70" y="24" width="500" height="330" rx="18" fill="none" stroke="#fff" stroke-width="12"/>
+<path d="M-40 430h2400v70H-40z" fill="#7a2c0c"/><path d="M-40 430h2400v14H-40z" fill="#a8431a"/>
+<path d="M170 430h290l30 14H190z" fill="#5c1f07"/>
+<path d="M284 372h72l10 52h-92z" fill="#d9d3e6"/><path d="M284 372h72l3 16h-78z" fill="#a79fc0"/><rect x="246" y="420" width="148" height="12" rx="6" fill="#f3f0fa"/>
+<rect x="150" y="136" width="340" height="240" rx="18" fill="#f3f0fa"/><path d="M150 346h340v12a18 18 0 0 1-18 18H168a18 18 0 0 1-18-18z" fill="#c9c2dc"/>
+<rect x="164" y="150" width="312" height="190" rx="6" fill="#1b2468"/><path d="M164 156a6 6 0 0 1 6-6h40v190h-40a6 6 0 0 1-6-6z" fill="#141a4d"/>
+<g stroke-width="8" stroke-linecap="round" fill="none"><path stroke="#5f6fd6" d="M176 172h20M176 190h14M176 208h20M176 226h12"/><path stroke="#ff9a52" d="M228 174h42M246 214h30M246 254h52M228 314h26"/><path stroke="#fff" d="M284 174h70M246 194h96M290 214h64M312 254h38M264 274h60"/><path stroke="#8fa0ff" d="M368 174h34M356 194h58M264 234h78M338 274h70M246 294h44"/></g>
+<g fill="none" stroke="#ff6a13" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M400 222l-20 20 20 20M440 222l20 20-20 20M428 214l-16 56"/></g>
+<g><rect x="514" y="286" width="98" height="146" rx="10" fill="#2b3790"/><path d="M590 286h12a10 10 0 0 1 10 10v126a10 10 0 0 1-10 10h-12z" fill="#1b2468"/><g fill="#141a4d"><rect x="524" y="300" width="58" height="26" rx="4"/><rect x="524" y="334" width="58" height="26" rx="4"/><rect x="524" y="368" width="58" height="26" rx="4"/></g><g fill="#fff"><circle cx="534" cy="313" r="4"/><circle cx="534" cy="347" r="4"/><circle cx="534" cy="381" r="4"/></g><path d="M548 313h26M548 347h26M548 381h26" stroke="#ff9a52" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M66 372q-46-20-40-74 40 14 44 66M70 366q-14-60 22-96 26 46-10 98M80 372q8-46 52-50-4 42-44 54" fill="#2f7d4f"/><path d="M70 366q-14-60 22-96-6 50-10 98z" fill="#1f5f3a"/><path d="M40 368h74l-9 64H49z" fill="#fff"/><path d="M92 368h22l-9 64H86z" fill="#e3cfc4"/>
+<path d="M438 396h44v26a12 12 0 0 1-12 12h-20a12 12 0 0 1-12-12z" fill="#fff"/><path d="M482 402h6a9 9 0 0 1 0 20h-6" fill="none" stroke="#fff" stroke-width="6"/><path d="M470 396h12v26a12 12 0 0 1-12 12z" fill="#e3cfc4"/>
+</svg></div></div></header>
+
+<main>
+<section class="band" id="work"><div class="in"><h2>Projects</h2>
+<article class="lead"><div><h3>TherapistMatch</h3><p>A platform that connects people with verified therapists. Clients are matched by language, specialty and appointment time, then book, pay and chat in one place.</p><p style="margin-top:12px">In development: an LLM assistant that gives students free support with academics and money, and refers sensitive issues to human therapists.</p><p class="tech">Python, Flask, SQLite, JavaScript, Paystack</p><a class="lk" href="https://github.com/IJOBA007/TherapistMatch">TherapistMatch code</a></div>
+<ul class="flow"><li><b>Match</b>By language and up to four specialties</li><li><b>Book</b>Schedule, reschedule or cancel sessions</li><li><b>Pay</b>Session payments through Paystack</li><li><b>Talk</b>Messages between client and therapist</li><li><b>Verify</b>Admins review therapist credentials</li></ul></article>
+<div class="shots"><figure><img src="img/therapistmatch-match.png" width="1280" height="866" loading="lazy" alt="TherapistMatch search page with a language, two specialties and matching therapists"><figcaption>Matching by language and specialty. Sample data.</figcaption></figure>
+<figure><img src="img/therapistmatch-chat.png" width="1280" height="866" loading="lazy" alt="TherapistMatch chat page with a paid session, a session timer and messages"><figcaption>Chat for a paid session, with a session timer. Sample data.</figcaption></figure></div>
+<article class="lead"><div><h3>Project Bedrock</h3><p>A retail microservices application running on Amazon EKS, with the whole environment written in Terraform. I deployed and verified it, then took it down to avoid running costs.</p><p class="tech">AWS, Kubernetes, Terraform, GitHub Actions</p><a class="lk" href="https://github.com/IJOBA007/innovatemart-bedrock">Project Bedrock code</a></div>
+<ul class="flow"><li><b>Network</b>VPC with private subnets in eu-west-1</li><li><b>Cluster</b>EKS with a managed node group</li><li><b>Access</b>Least-privilege IAM and a read-only developer role</li><li><b>Pipeline</b>Plan on pull request, apply on merge</li></ul></article>
+<div class="two small"><article><h3>Cloud-deployed landing page</h3><p>A hostel booking landing page, served by Nginx on an Ubuntu EC2 server I set up, with HTTPS from Let’s Encrypt.</p><a class="lk" href="https://github.com/IJOBA007/Landing-page">Landing page code</a></article>
+<article><h3>Code with Ijoba</h3><p>My tech landing page in plain HTML, CSS and JavaScript, with a video and a working contact form.</p><a class="lk" href="https://ijoba007.github.io/my-tech-landing-page/">Visit the site</a><a class="lk" href="https://github.com/IJOBA007/my-tech-landing-page">Site code</a></article></div>
+</div></section>
+
+<section class="band tint" id="experience"><div class="in"><h2>Experience</h2>
+<div class="job"><time class="now">May 2026 to now</time><h3>Frontend Engineer<span>Retalia</span></h3><p>I turn wireframes and mockups into responsive, production-ready features in Next.js, and tune them for speed across browsers and devices.</p></div>
+<div class="job"><time>May to October 2026</time><h3>Software Engineering Intern<span>Heyfood Technologies</span></h3><p>I worked across the stack on logistics and delivery platforms in Python and JavaScript, with sprints, code reviews and structured testing.</p></div>
+<div class="job"><time>August to October 2025</time><h3>Technology Support Intern<span>Qore Technologies</span></h3><p>I helped monitor and maintain internal fintech infrastructure, and resolved IT service tickets with the support team.</p></div>
+<div class="job"><time>October 2024</time><h3>Intern<span>AltSchool Africa</span></h3><p>I completed cloud engineering coursework in Linux administration, networking and system architecture, and built web interfaces.</p></div>
+</div></section>
+
+<section class="band" id="skills"><div class="in"><h2>Skills</h2>
+<div class="skills"><div><h3>Languages</h3><ul><li>JavaScript</li><li>Python</li><li>HTML and CSS</li><li>C++</li></ul></div><div><h3>Web</h3><ul><li>Next.js</li><li>React</li><li>Flask</li><li>Responsive design</li></ul></div><div><h3>Cloud and DevOps</h3><ul><li>AWS</li><li>Terraform</li><li>Linux</li><li>Git and GitHub</li></ul></div></div>
+</div></section>
+
+<section class="band tint"><div class="in two"><div><h2>Education</h2><h3>B.Sc. Computer Science</h3><p>Caleb University</p><p class="meta">2023 to 2027, in progress</p></div>
+<div><h2>Certifications</h2><ul class="cert"><li><b>Building with LLMs</b><span class="meta">African Technology Forum, November 2026</span></li><li><b>Cloud Engineering</b><span class="meta">AltSchool Africa, October 2025</span></li><li><b>AI Skills Navigation</b><span class="meta">Microsoft, June 2026</span></li><li><b>Responsive Web Design</b><span class="meta">freeCodeCamp, September 2025</span></li></ul></div></div></section>
+</main>
+
+<section class="band hot" id="contact"><div class="in"><h2>Have a role or a project in mind?</h2>
+<a class="mail" id="mail" href="mailto:aadetona111@gmail.com">aadetona111@gmail.com</a>
+<div class="row"><button class="btn f" id="copy" type="button" aria-live="polite">Copy email</button><a class="btn" href="https://www.linkedin.com/in/adetona017">LinkedIn</a><a class="btn" href="https://github.com/IJOBA007">GitHub</a></div>
+<footer>© 2026 Adetona Adeyemi</footer></div></section>
+<script>
+{const b=document.getElementById('copy'),m=document.getElementById('mail');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(m.textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren(m);b.textContent='Email selected'}setTimeout(()=>b.textContent='Copy email',2000)})}
+</script>
+</body>
+</html>

@@ -53,13 +53,22 @@ header{padding:16px max(5vw,18px) 0;overflow:hidden}
 .skills li{font-size:20px;font-weight:600;padding:9px 0;border-top:1px solid var(--line)}
 .skills h3{margin-bottom:14px}
 .cert li{padding:14px 0;border-top:1px solid var(--line)}.cert b{display:block;font-size:19px}
+.more{margin-top:clamp(28px,3vw,44px);font-size:19px}.more .lk{margin:0}
+.see{display:flex;align-items:center;gap:18px;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.see img{flex:none;width:116px;height:84px;object-fit:cover;border:1px solid var(--line);border-radius:8px}
+.see>span>*{display:block}.see u{color:var(--blue);font-weight:600;text-underline-offset:4px;margin-top:2px}
+dialog{width:min(94vw,1000px);max-height:94vh;padding:14px;border:0;border-radius:14px;background:#fff;color:#23120a;color-scheme:light}
+dialog::backdrop{background:#1a0f0acc}
+dialog form{display:flex;justify-content:flex-end;align-items:center;margin-bottom:12px}dialog .lk{margin-right:auto}
+dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(94vh - 100px);margin:auto}
 .mail{font-size:clamp(22px,4vw,40px);font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere;display:inline-block;margin-bottom:24px}
 footer{margin-top:clamp(40px,5vw,72px);font-size:15px}
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);padding-bottom:clamp(36px,4vw,56px)}
 .shots figure{margin:0}.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
 .shots figcaption{color:var(--soft);font-size:15px;margin-top:10px}
 @media(max-width:860px){.hero,.lead,.two,.skills,.shots{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}.job{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:460px){.flow li{grid-template-columns:minmax(0,1fr);gap:0}nav{gap:0 18px}nav a:first-child{width:100%}}
+@media(max-width:640px){nav{gap:0 clamp(10px,4vw,24px)}nav a{font-size:16px}nav a:first-child{width:100%}}
+@media(max-width:460px){.flow li{grid-template-columns:minmax(0,1fr);gap:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -95,10 +104,11 @@ footer{margin-top:clamp(40px,5vw,72px);font-size:15px}
 <ul class="flow"><li><b>Match</b>By language and up to four specialties</li><li><b>Book</b>Schedule, reschedule or cancel sessions</li><li><b>Pay</b>Session payments through Paystack</li><li><b>Talk</b>Messages between client and therapist</li><li><b>Verify</b>Admins review therapist credentials</li></ul></article>
 <div class="shots"><figure><img src="img/therapistmatch-match.png" width="1280" height="866" loading="lazy" alt="TherapistMatch search page with a language, two specialties and matching therapists"><figcaption>Matching by language and specialty. Sample data.</figcaption></figure>
 <figure><img src="img/therapistmatch-chat.png" width="1280" height="866" loading="lazy" alt="TherapistMatch chat page with a paid session, a session timer and messages"><figcaption>Chat for a paid session, with a session timer. Sample data.</figcaption></figure></div>
-<article class="lead"><div><h3>Project Bedrock</h3><p>A retail microservices application on Amazon EKS, first built as my final project for AltSchool Cloud Engineering. I’ve since rebuilt the network, IAM roles and cluster in Terraform. It isn’t running on AWS.</p><p class="tech">AWS, Kubernetes, Terraform</p><a class="lk" href="https://github.com/IJOBA007/innovatemart-bedrock">Project Bedrock code</a></div>
+<article class="lead"><div><h3>Project Bedrock</h3><p>A retail microservices application on Amazon EKS, first built as my final project for AltSchool Cloud Engineering. I’ve since rebuilt the network, IAM roles and cluster in Terraform. It isn’t running on AWS.</p><p class="tech">AWS, Kubernetes, Terraform</p></div>
 <ul class="flow"><li><b>Network</b>VPC with public and private subnets in two zones</li><li><b>Cluster</b>EKS with a managed node group</li><li><b>Access</b>Separate IAM roles for the cluster and servers</li></ul></article>
-<div class="two small"><article><h3>Cloud-deployed landing page</h3><p>A hostel booking landing page, served by Nginx on an Ubuntu EC2 server I set up, with HTTPS from Let’s Encrypt.</p><a class="lk" href="https://github.com/IJOBA007/Landing-page">Landing page code</a></article>
-<article><h3>Code with Ijoba</h3><p>My tech landing page in plain HTML, CSS and JavaScript, with a video and a working contact form.</p><a class="lk" href="https://ijoba007.github.io/my-tech-landing-page/">Visit the site</a><a class="lk" href="https://github.com/IJOBA007/my-tech-landing-page">Site code</a></article></div>
+<div class="two small"><article><h3>Cloud-deployed landing page</h3><p>A hostel booking landing page, served by Nginx on an Ubuntu EC2 server I set up, with HTTPS from Let’s Encrypt.</p></article>
+<article><h3>Code with Ijoba</h3><p>My tech landing page in plain HTML, CSS and JavaScript, with a video and a working contact form.</p></article></div>
+<p class="more">For code and more projects, <a class="lk" href="https://github.com/IJOBA007">check my GitHub</a></p>
 </div></section>
 
 <section class="band tint" id="experience"><div class="in"><h2>Experience</h2>
@@ -113,8 +123,10 @@ footer{margin-top:clamp(40px,5vw,72px);font-size:15px}
 </div></section>
 
 <section class="band tint"><div class="in two"><div><h2>Education</h2><h3>B.Sc. Computer Science</h3><p>Caleb University</p><p class="meta">2023 to 2027, in progress</p></div>
-<div><h2>Certifications</h2><ul class="cert"><li><b>Building with LLMs</b><span class="meta">African Technology Forum, November 2026</span></li><li><b>Cloud Engineering</b><span class="meta">AltSchool Africa, October 2025</span></li><li><b>AI Skills Navigation</b><span class="meta">Microsoft, June 2026</span></li><li><b>Responsive Web Design</b><span class="meta">freeCodeCamp, September 2025</span></li></ul></div></div></section>
+<div><h2>Certifications</h2><ul class="cert"><li><b>Building with LLMs</b><span class="meta">African Technology Forum, November 2026</span></li><li><button class="see" type="button" data-cert="c1"><img src="img/cert-altschool.jpg" width="2100" height="1623" loading="lazy" alt=""><span><b>Cloud Engineering</b><span class="meta">AltSchool Africa, October 2025</span><u>View certificate</u></span></button></li><li><b>AI Skills Navigation</b><span class="meta">Microsoft, June 2026</span></li><li><button class="see" type="button" data-cert="c2"><img src="img/cert-freecodecamp.jpg" width="2094" height="1287" loading="lazy" alt=""><span><b>Responsive Web Design</b><span class="meta">freeCodeCamp, September 2025</span><u>View certificate</u></span></button></li></ul></div></div></section>
 </main>
+<dialog id="c1" aria-label="Cloud Engineering certificate"><form method="dialog"><button class="btn">Close</button></form><img src="img/cert-altschool.jpg" width="2100" height="1623" loading="lazy" alt="AltSchool Africa diploma in Cloud Engineering, awarded to Adetona Adeyemi on 24 October 2025"></dialog>
+<dialog id="c2" aria-label="Responsive Web Design certificate"><form method="dialog"><a class="lk" href="https://www.freecodecamp.org/certification/ijoba/responsive-web-design">Verify on freeCodeCamp</a><button class="btn">Close</button></form><img src="img/cert-freecodecamp.jpg" width="2094" height="1287" loading="lazy" alt="freeCodeCamp Responsive Web Design certification, awarded to Adeyemi Adetona on 15 September 2025"></dialog>
 
 <section class="band hot" id="contact"><div class="in"><h2>Have a role or a project in mind?</h2>
 <a class="mail" id="mail" href="mailto:aadetona111@gmail.com">aadetona111@gmail.com</a>
@@ -123,6 +135,8 @@ footer{margin-top:clamp(40px,5vw,72px);font-size:15px}
 <script>
 {const b=document.getElementById('copy'),m=document.getElementById('mail');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(m.textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren(m);b.textContent='Email selected'}setTimeout(()=>b.textContent='Copy email',2000)})}
+for(const b of document.querySelectorAll('[data-cert]'))b.addEventListener('click',()=>document.getElementById(b.dataset.cert).showModal());
+for(const d of document.querySelectorAll('dialog'))d.addEventListener('click',e=>{if(e.target===d)d.close()});
 </script>
 </body>
 </html>
